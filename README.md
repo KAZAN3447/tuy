@@ -31,7 +31,7 @@
 - 📞 **Calls**: voice and video, group calls, screen sharing
 - 🕘 **Scheduled messages**: write now, send later
 - 📢 **Channels**: search, follow, read
-- 🔔 **Runs in the background**: notifications with quick reply, starts with Windows if you want
+- 🔔 **Runs in the background**: notifications with quick reply; starts with Windows (you can turn this off)
 - 🔄 **Updates itself**: only signed versions are installed
 
 <p align="center">
@@ -75,7 +75,7 @@
 - 📞 **Aramalar**: sesli ve görüntülü, grup araması, ekran paylaşma
 - 🕘 **Zamanlanmış mesaj**: şimdi yaz, sonra gitsin
 - 📢 **Kanallar**: ara, takip et, oku
-- 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır, istersen bilgisayarla birlikte açılır
+- 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır; bilgisayarla birlikte açılır (ayarlardan kapatılır)
 - 🔄 **Kendini günceller**: yalnızca imzalı sürümler kurulur
 
 ### Kurulum
