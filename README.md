@@ -32,6 +32,7 @@
 - 🕘 **Scheduled messages**: write now, send later
 - 📢 **Channels**: search, follow, read
 - 🔔 **Runs in the background**: notifications with quick reply; starts with Windows (you can turn this off)
+- 🎨 **Your look**: dark or light theme, chat backgrounds, text size, keyboard shortcuts
 - 🔄 **Updates itself**: only signed versions are installed
 
 <p align="center">
@@ -76,6 +77,7 @@
 - 🕘 **Zamanlanmış mesaj**: şimdi yaz, sonra gitsin
 - 📢 **Kanallar**: ara, takip et, oku
 - 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır; bilgisayarla birlikte açılır (ayarlardan kapatılır)
+- 🎨 **Görünüm**: koyu ya da açık tema, sohbet arka planı, yazı boyutu, klavye kısayolları
 - 🔄 **Kendini günceller**: yalnızca imzalı sürümler kurulur
 
 ### Kurulum
