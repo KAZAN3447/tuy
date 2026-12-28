@@ -27,8 +27,8 @@
 ### What it does
 
 - 💬 **Chats and groups**: replies, reactions, editing, forwarding, polls, starred and pinned messages
-- 📷 **Media**: photos, videos, GIFs, stickers, voice messages; photos and PDFs open inside the app
-- 📞 **Calls**: voice and video, group calls, screen sharing
+- 📷 **Media**: photos, videos, GIFs, stickers, voice messages; photos, videos and PDFs open inside the app
+- 📞 **Calls**: voice and video, group calls, screen sharing; see who is talking, choose your microphone and speaker
 - 🕘 **Scheduled messages**: write now, send later
 - 📢 **Channels**: search, follow, read
 - 🔔 **Runs in the background**: notifications with quick reply; starts with Windows (you can turn this off)
@@ -72,8 +72,8 @@
 ### Neler var
 
 - 💬 **Sohbetler ve gruplar**: yanıtlama, tepki, düzenleme, iletme, anket, yıldızlı ve sabitlenmiş mesajlar
-- 📷 **Medya**: fotoğraf, video, GIF, çıkartma, sesli mesaj; fotoğraflar ve PDF'ler Tüy'ün içinde açılır
-- 📞 **Aramalar**: sesli ve görüntülü, grup araması, ekran paylaşma
+- 📷 **Medya**: fotoğraf, video, GIF, çıkartma, sesli mesaj; fotoğraflar, videolar ve PDF'ler Tüy'ün içinde açılır
+- 📞 **Aramalar**: sesli ve görüntülü, grup araması, ekran paylaşma; konuşanın çerçevesi yanar, mikrofon ve hoparlör seçilir
 - 🕘 **Zamanlanmış mesaj**: şimdi yaz, sonra gitsin
 - 📢 **Kanallar**: ara, takip et, oku
 - 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır; bilgisayarla birlikte açılır (ayarlardan kapatılır)
