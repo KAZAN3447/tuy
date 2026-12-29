@@ -20,18 +20,19 @@
 
 | 🪶 Memory | 💤 When idle | 📦 Size |
 |:---:|:---:|:---:|
-| about 75 MB with the window open | 0% processor | a single 58 MB file |
+| about 80 MB with the window open | 0% processor | a single 65 MB file |
 
-<sub>Measured on one computer with version 0.2.0; yours may differ.</sub>
+<sub>Measured on one computer with version 0.4.0 and sample chats; yours may differ.</sub>
 
 ### What it does
 
 - 💬 **Chats and groups**: replies, reactions, editing, forwarding, polls, starred and pinned messages
-- 📷 **Media**: photos, videos, GIFs, stickers, voice messages; photos, videos and PDFs open inside the app
+- 📷 **Media**: photos, videos, GIFs, stickers, voice messages; photos, videos and PDFs open inside the app; PDFs show their first page in the chat, and you can copy their text, even from scans
 - 📞 **Calls**: voice and video, group calls, screen sharing; see who is talking, choose your microphone and speaker
 - 🕘 **Scheduled messages**: write now, send later
 - 📢 **Channels**: search, follow, read
 - 🔔 **Runs in the background**: notifications with quick reply; starts with Windows (you can turn this off)
+- 🔒 **App lock**: Tüy asks for your password when it starts and after you've been away
 - 🎨 **Your look**: dark or light theme, chat backgrounds, text size, keyboard shortcuts
 - 🔄 **Updates itself**: only signed versions are installed
 
@@ -53,7 +54,7 @@
 > [!WARNING]
 > This is not an official WhatsApp app and is not affiliated with Meta. Using it may violate the terms of service; your account could be restricted or banned.
 
-- Your messages are stored on your own computer, unencrypted. Don't share Tüy's data folder.
+- Your messages are stored on your own computer, unencrypted. Don't share Tüy's data folder. The app lock protects the window, not these files.
 - This is an early version; some things may not work as expected.
 - This page only has the ready-to-use program; the source code is not published.
 
@@ -65,18 +66,19 @@
 
 | 🪶 Bellek | 💤 Boştayken | 📦 Boyut |
 |:---:|:---:|:---:|
-| pencere açıkken yaklaşık 75 MB | işlemci %0 | 58 MB'lık tek dosya |
+| pencere açıkken yaklaşık 80 MB | işlemci %0 | 65 MB'lık tek dosya |
 
-<sub>0.2.0 sürümüyle tek bir bilgisayarda ölçüldü; sende farklı çıkabilir.</sub>
+<sub>0.4.0 sürümü ve örnek sohbetlerle tek bir bilgisayarda ölçüldü; sende farklı çıkabilir.</sub>
 
 ### Neler var
 
 - 💬 **Sohbetler ve gruplar**: yanıtlama, tepki, düzenleme, iletme, anket, yıldızlı ve sabitlenmiş mesajlar
-- 📷 **Medya**: fotoğraf, video, GIF, çıkartma, sesli mesaj; fotoğraflar, videolar ve PDF'ler Tüy'ün içinde açılır
+- 📷 **Medya**: fotoğraf, video, GIF, çıkartma, sesli mesaj; fotoğraflar, videolar ve PDF'ler Tüy'ün içinde açılır; PDF'lerin ilk sayfası sohbette görünür, taranmış olsa da yazısı kopyalanır
 - 📞 **Aramalar**: sesli ve görüntülü, grup araması, ekran paylaşma; konuşanın çerçevesi yanar, mikrofon ve hoparlör seçilir
 - 🕘 **Zamanlanmış mesaj**: şimdi yaz, sonra gitsin
 - 📢 **Kanallar**: ara, takip et, oku
 - 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır; bilgisayarla birlikte açılır (ayarlardan kapatılır)
+- 🔒 **Uygulama kilidi**: Tüy açılırken ve bir süre dokunmayınca şifreni sorar
 - 🎨 **Görünüm**: koyu ya da açık tema, sohbet arka planı, yazı boyutu, klavye kısayolları
 - 🔄 **Kendini günceller**: yalnızca imzalı sürümler kurulur
 
@@ -91,6 +93,6 @@
 > [!WARNING]
 > Resmî bir WhatsApp uygulaması değildir, Meta ile bağlantısı yoktur. Kullanımı hizmet şartlarına aykırı olabilir; hesabın kısıtlanabilir ya da kapatılabilir.
 
-- Mesajların kendi bilgisayarında, şifrelenmeden saklanır. Tüy'ün veri klasörünü kimseyle paylaşma.
+- Mesajların kendi bilgisayarında, şifrelenmeden saklanır. Tüy'ün veri klasörünü kimseyle paylaşma. Uygulama kilidi bu dosyaları değil, pencereyi korur.
 - Bu erken bir sürüm; bazı şeyler beklediğin gibi çalışmayabilir.
 - Bu sayfada yalnızca hazır program var; kaynak kodu yayınlanmadı.
