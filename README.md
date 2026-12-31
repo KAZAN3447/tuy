@@ -20,9 +20,9 @@
 
 | 🪶 Memory | 💤 When idle | 📦 Size |
 |:---:|:---:|:---:|
-| about 80 MB with the window open | 0% processor | a single 65 MB file |
+| about 80 MB with the window open | 0% processor | a single 66 MB file |
 
-<sub>Measured on one computer with version 0.4.0 and sample chats; yours may differ.</sub>
+<sub>Measured on one computer with version 0.5.0 and sample chats; yours may differ. The notch adds about 30 MB if you turn it on.</sub>
 
 ### What it does
 
@@ -32,6 +32,8 @@
 - 🕘 **Scheduled messages**: write now, send later
 - 📢 **Channels**: search, follow, read
 - 🔔 **Runs in the background**: notifications with quick reply; starts with Windows (you can turn this off)
+- 🏝️ **A notch at the top of your screen** (off until you turn it on): messages, calls, what's playing, volume, your games, a focus timer, to-dos, recent copies, a file shelf and screen recording, for all your programs. You pick which tabs it shows
+- 🐈 **Your desktop, if you like**: widgets, 14 looks, a bar with your programs, and a cat
 - 🔒 **App lock**: Tüy asks for your password when it starts and after you've been away
 - 🎨 **Your look**: dark or light theme, chat backgrounds, text size, keyboard shortcuts
 - 🔄 **Updates itself**: only signed versions are installed
@@ -40,6 +42,8 @@
   <img src="gorsel/anket.png" alt="Chat and poll" width="49%">
   <img src="gorsel/arama.png" alt="Group video call" width="49%">
 </p>
+
+<p align="center"><img src="gorsel/masaustu.png" alt="The notch, desktop widgets and the bar" width="100%"></p>
 
 <p align="center"><sub>The people and messages in the pictures are made up.</sub></p>
 
@@ -66,9 +70,9 @@
 
 | 🪶 Bellek | 💤 Boştayken | 📦 Boyut |
 |:---:|:---:|:---:|
-| pencere açıkken yaklaşık 80 MB | işlemci %0 | 65 MB'lık tek dosya |
+| pencere açıkken yaklaşık 80 MB | işlemci %0 | 66 MB'lık tek dosya |
 
-<sub>0.4.0 sürümü ve örnek sohbetlerle tek bir bilgisayarda ölçüldü; sende farklı çıkabilir.</sub>
+<sub>0.5.0 sürümü ve örnek sohbetlerle tek bir bilgisayarda ölçüldü; sende farklı çıkabilir. Çentiği açarsan 30 MB kadar eklenir.</sub>
 
 ### Neler var
 
@@ -78,6 +82,8 @@
 - 🕘 **Zamanlanmış mesaj**: şimdi yaz, sonra gitsin
 - 📢 **Kanallar**: ara, takip et, oku
 - 🔔 **Arka planda çalışır**: bildirimden yanıt yazılır; bilgisayarla birlikte açılır (ayarlardan kapatılır)
+- 🏝️ **Ekranının üstünde çentik** (sen açana kadar kapalıdır): mesajlar, aramalar, çalan şarkı, ses, oyunların, odak sayacı, işler, son kopyaladıkların, dosya rafı ve ekran kaydı; bütün programlarla çalışır, sekmelerini sen seçersin
+- 🐈 **İstersen masaüstün de**: parçalar, 14 görünüm, programlarının durduğu bir çubuk ve bir kedi
 - 🔒 **Uygulama kilidi**: Tüy açılırken ve bir süre dokunmayınca şifreni sorar
 - 🎨 **Görünüm**: koyu ya da açık tema, sohbet arka planı, yazı boyutu, klavye kısayolları
 - 🔄 **Kendini günceller**: yalnızca imzalı sürümler kurulur
